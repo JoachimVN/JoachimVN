@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 178" width="1000" height="178" role="img" aria-label="Language mix: TypeScript 58.1 percent, Java 23.6 percent, CSS 8.3 percent, JavaScript 4.1 percent, Python 3.0 percent, Other 3.0 percent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 204" width="1000" height="204" role="img" aria-label="Language mix: TypeScript 58.1 percent, Java 23.5 percent, CSS 8.3 percent, JavaScript 4.0 percent, Python 3.0 percent, PowerShell 1.5 percent, Other 1.5 percent">
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
@@ -8,29 +8,32 @@
       <animate attributeName="width" values="0;0;912" keyTimes="0;0.1304;1" dur="1.15s" begin="0s" fill="freeze"/>
     </rect></clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="999" height="177" fill="#09090E" stroke="#26252E"/>
-  <rect x="12.5" y="12.5" width="975.0" height="153" fill="none" stroke="#26252E" opacity="0.7"/>
-  <rect x="1" y="1" width="998" height="176" filter="url(#grain)" opacity="0.05" style="mix-blend-mode:overlay"/>
+  <rect x="0.5" y="0.5" width="999" height="203" fill="#09090E" stroke="#26252E"/>
+  <rect x="12.5" y="12.5" width="975.0" height="179" fill="none" stroke="#26252E" opacity="0.7"/>
+  <rect x="1" y="1" width="998" height="202" filter="url(#grain)" opacity="0.05" style="mix-blend-mode:overlay"/>
   <text x="44" y="48.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#89836F">LANGUAGE MIX</text>
   <rect x="44" y="56.0" width="30" height="2" fill="#00ADD8"/>
   <rect x="44" y="70.0" width="912" height="1" fill="#26252E"/>
-  <g clip-path="url(#wipe)"><rect x="44.00" y="86" width="527.74" height="18" fill="#2b7489"/><rect x="573.74" y="86" width="213.00" height="18" fill="#b07219"/><rect x="788.73" y="86" width="73.57" height="18" fill="#563d7c"/><rect x="864.30" y="86" width="34.96" height="18" fill="#f1e05a"/><rect x="901.26" y="86" width="25.76" height="18" fill="#3572A5"/><rect x="929.02" y="86" width="24.98" height="18" fill="#888888"/></g>
+  <g clip-path="url(#wipe)"><rect x="44.00" y="86" width="527.93" height="18" fill="#2b7489"/><rect x="573.93" y="86" width="212.41" height="18" fill="#b07219"/><rect x="788.35" y="86" width="73.36" height="18" fill="#563d7c"/><rect x="863.71" y="86" width="34.86" height="18" fill="#f1e05a"/><rect x="900.57" y="86" width="25.68" height="18" fill="#3572A5"/><rect x="928.25" y="86" width="11.96" height="18" fill="#888888"/><rect x="942.21" y="86" width="11.79" height="18" fill="#888888"/></g>
   <rect x="44.0" y="118.0" width="8" height="8" fill="#2b7489"/>
   <text x="58.0" y="126.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">TypeScript</text>
   <text x="318.0" y="126.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">58.1%</text>
   <rect x="348.0" y="118.0" width="8" height="8" fill="#b07219"/>
   <text x="362.0" y="126.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">Java</text>
-  <text x="622.0" y="126.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">23.6%</text>
+  <text x="622.0" y="126.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">23.5%</text>
   <rect x="652.0" y="118.0" width="8" height="8" fill="#563d7c"/>
   <text x="666.0" y="126.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">CSS</text>
   <text x="926.0" y="126.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">8.3%</text>
   <rect x="44.0" y="144.0" width="8" height="8" fill="#f1e05a"/>
   <text x="58.0" y="152.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">JavaScript</text>
-  <text x="318.0" y="152.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">4.1%</text>
+  <text x="318.0" y="152.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">4.0%</text>
   <rect x="348.0" y="144.0" width="8" height="8" fill="#3572A5"/>
   <text x="362.0" y="152.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">Python</text>
   <text x="622.0" y="152.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">3.0%</text>
   <rect x="652.0" y="144.0" width="8" height="8" fill="#888888"/>
-  <text x="666.0" y="152.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">Other</text>
-  <text x="926.0" y="152.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">3.0%</text>
+  <text x="666.0" y="152.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">PowerShell</text>
+  <text x="926.0" y="152.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">1.5%</text>
+  <rect x="44.0" y="170.0" width="8" height="8" fill="#888888"/>
+  <text x="58.0" y="178.0" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#F2EFE6">Other</text>
+  <text x="318.0" y="178.0" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#89836F">1.5%</text>
 </svg>

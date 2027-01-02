@@ -1,16 +1,17 @@
 {
-  "commits": 5656,
-  "prs": 293,
+  "commits": 5698,
+  "prs": 298,
   "issues": 111,
   "repos": 10,
   "stars": 7,
   "followers": 2,
   "languages": {
-    "TypeScript": 3399444,
+    "TypeScript": 3409980,
     "Java": 1379675,
     "CSS": 484932,
     "JavaScript": 237180,
     "Python": 178130,
-    "Other": 173156
+    "PowerShell": 89834,
+    "Other": 88735
   }
 }
